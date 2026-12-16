@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doyzfin.github.io/craftfolio-astro-demo/sitemap-index.xml
